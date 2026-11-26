@@ -4,9 +4,9 @@
   "source": {
     "repository": "andreutida/strategy-os-",
     "branch": "main",
-    "commit": "651f285c8bfde2e92362767516da06b09192d4fc",
-    "commitDate": "2026-11-16T08:20:35-03:00",
-    "subject": "Backlog: alinhar entre agrupamentos — decisão do PO: o agrupamento cresce"
+    "commit": "7f68e140fd9fbd6a51b1378c6ef22d8fe98b1ca0",
+    "commitDate": "2026-11-20T11:23:44-03:00",
+    "subject": "Merge da main (nuvem, etapa 1) no Diagnóstico"
   },
   "build": {
     "directory": "react-flow-editor",
@@ -15,23 +15,23 @@
   },
   "files": [
     {
-      "path": "assets/ContextMapApp-DWCEDvUo.js",
-      "sha256": "c4e995f3cfe3cf415fc8a5b807ce392af2a66e99708a6ffb6da0876761f47271",
-      "bytes": 108086
+      "path": "assets/ContextMapApp-SXzzzWq3.js",
+      "sha256": "79b43202542529754534a992d11b49659e4642a95cf142c80995ebf8c7fb3471",
+      "bytes": 109478
     },
     {
-      "path": "assets/ContextMapApp-Dp35ZwdF.css",
-      "sha256": "bc4a47a154d980ff6679de09498255e8cb07ec6ea98e5fd920cfa2ea24d9de84",
-      "bytes": 32450
+      "path": "assets/ContextMapApp-rRM3vAh_.css",
+      "sha256": "dee2ef7cf90a970e92ceee28c032f72c843cd558baf9e65addbab73776aabd53",
+      "bytes": 33866
     },
     {
-      "path": "assets/MarketMapApp-BJ29ELg5.js",
-      "sha256": "03437b9e46919bf1c0f324a6f2333e9a6a635b5e7d09f2a8d8c7502a7772d1a5",
+      "path": "assets/MarketMapApp-8lDL5u4H.js",
+      "sha256": "fa958ac798e9306474a3d4788232301f13718fd9622fc23fff714fe84be9d2f0",
       "bytes": 228
     },
     {
-      "path": "assets/PlanMapApp-JJ038X8Y.js",
-      "sha256": "aaa8ad9f12227277561ad91b4d830fab68417d1ad6a82b63e11e2d2d4140c853",
+      "path": "assets/PlanMapApp-36LQG_Pc.js",
+      "sha256": "45525c70a7bd6d3be06ffbfc9544c474586bfc00423a42aa6ff270dbb933753d",
       "bytes": 163731
     },
     {
@@ -40,18 +40,18 @@
       "bytes": 67958
     },
     {
-      "path": "assets/cloudAdapter-CQ9HJZZg.js",
-      "sha256": "fe84155e6976e2799586a6866c5f429001649747bede5474dd766538892e055f",
-      "bytes": 2077
+      "path": "assets/cloudAdapter-CJf_-q4J.js",
+      "sha256": "fbee3350ddeecbfd0778349d4fb4516c850ae8f350af5f8cfff2692667f49e95",
+      "bytes": 2078
     },
     {
-      "path": "assets/idbBackend-DbBNcDU3.js",
-      "sha256": "44b68ea668a112cc1769ee4a97d2c7dde2cace95e5cb776b91858d4c1e90ded8",
+      "path": "assets/idbBackend-DYhDxwJY.js",
+      "sha256": "6559cfa127cf53abae14d1615478d2e0459023170af9f1abe3950f54962886e7",
       "bytes": 24127
     },
     {
-      "path": "assets/index-B3wDvsUV.js",
-      "sha256": "ed85c03e62f17dcc25feebd3b25a31f1efcb94bea37838e3971610ff971493e9",
+      "path": "assets/index-BAbLN3u9.js",
+      "sha256": "f5be334448e3e4e3e582d0f27771c101edf736a7fa1e18d6f4f4c03e3734c7f8",
       "bytes": 579407
     },
     {
@@ -70,13 +70,13 @@
       "bytes": 8539
     },
     {
-      "path": "assets/repository-xPPQJOfp.js",
-      "sha256": "8b09b01f360bb094917814b2ddc1bbfd360fc2e9407ef18026391109ee8607c4",
-      "bytes": 83148
+      "path": "assets/repository-DyRnl9AZ.js",
+      "sha256": "2ca23a9119c783511900eabf88ad723c1050d64e63a0dc66452d7afba967cb45",
+      "bytes": 83749
     },
     {
       "path": "index.html",
-      "sha256": "476a4439fcf0e335db7f6501261aaaa36e76ca480dba0437e7ae7b2454cfa296",
+      "sha256": "8261b2cdf92eebd57a9f43dae3af288afbd1ea772f38c2d912fdd700caa9e1c4",
       "bytes": 883
     }
   ]
