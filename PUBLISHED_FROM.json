@@ -4,9 +4,9 @@
   "source": {
     "repository": "andreutida/strategy-os-",
     "branch": "main",
-    "commit": "19174dcdd8bc42fafa26bc7a31296e6d4bc726f1",
-    "commitDate": "2026-11-26T22:16:47-03:00",
-    "subject": "Bloco de texto: roda rola o texto (não o zoom) e teste do Enter com IME (Codex)"
+    "commit": "35ac76685f0960e5079d64b527fc0a52e9de4ea8",
+    "commitDate": "2026-11-27T19:39:55-03:00",
+    "subject": "Agrupamento recolhido sem a contagem de conteúdo na tela"
   },
   "build": {
     "directory": "react-flow-editor",
@@ -15,24 +15,19 @@
   },
   "files": [
     {
-      "path": "assets/ContextMapApp-BkEI9oVI.css",
-      "sha256": "ab7862569e154bce81ba8babbf7bfeca1f3f3726cf6b3ead056201f2d2232c7d",
-      "bytes": 34755
+      "path": "assets/ContextMapApp-B4qKjDVP.css",
+      "sha256": "1629edc899b7edefd0bbd4601dead38a1e0dd1c330efdfa5c1191316a5285897",
+      "bytes": 34566
     },
     {
-      "path": "assets/ContextMapApp-DPGiY2J9.js",
-      "sha256": "bcaa6196e97ea5d5de8ef06f4905a99d5c42246ace02dced44882661e5f8e880",
-      "bytes": 110842
+      "path": "assets/ContextMapApp-ZGdrzhEU.js",
+      "sha256": "31bc70693dbd2a725832d535e76a8250f320775a0326448f77074de2668d34b0",
+      "bytes": 110734
     },
     {
-      "path": "assets/MarketMapApp-TyuK9m7s.js",
-      "sha256": "39c3f495b17982a7b67e1b9c418a911a5dd37d54782b4190870f7970fe467c3a",
+      "path": "assets/MarketMapApp-BkSEjsFo.js",
+      "sha256": "22152eff8e06736fa158efca01a9ff774b5f1faa44444ef93fb7411d82eb4d3e",
       "bytes": 228
-    },
-    {
-      "path": "assets/PlanMapApp-CQ3Z9mIf.js",
-      "sha256": "7d826d5804ecc4efde64712b735f4ad491e209919631aae1e1eaaebee9b00e81",
-      "bytes": 163731
     },
     {
       "path": "assets/PlanMapApp-MFKinriR.css",
@@ -40,24 +35,29 @@
       "bytes": 67958
     },
     {
+      "path": "assets/PlanMapApp-V-Q9vNfX.js",
+      "sha256": "38a19d0a3936ad91259e975f7f9b9db08d4f1e6b6ad6cb02961a22d4143cb4c0",
+      "bytes": 163731
+    },
+    {
       "path": "assets/cloudAdapter-CLW9iRw9.js",
       "sha256": "7ed09ed2a47a205f0c08711ecd20a5e24d85f8ea62dfc1c466109e77bc3dcd5f",
       "bytes": 2078
     },
     {
-      "path": "assets/idbBackend-BjLAAggt.js",
-      "sha256": "a5ecc9e82f6c3f093124609c1a02def32d49c3f0148d045ccccea5b6956dc92e",
+      "path": "assets/idbBackend-D1zZACVx.js",
+      "sha256": "b6607a3e1753e5c7da07dd60ba98d9320c8531dfc29b14161c32bebb58c69964",
       "bytes": 24127
-    },
-    {
-      "path": "assets/index-Bop4eHT9.js",
-      "sha256": "c3d5719880bfb176c4ee5dbe17e828f3b86fbf5526c2d53ec859b758fe60b34f",
-      "bytes": 579502
     },
     {
       "path": "assets/index-CVvJ_6M4.css",
       "sha256": "199f2e22334a98f228daffda108254d7736140e5e43e865a911368c4d4a86773",
       "bytes": 109930
+    },
+    {
+      "path": "assets/index-DASZzDIo.js",
+      "sha256": "b0ed6fb798517326263a178aae1d6a30b0e064ab90beadb788fa25ac77c959e8",
+      "bytes": 579502
     },
     {
       "path": "assets/marketPanel-B2IYkVH8.js",
@@ -76,7 +76,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "37fcf01a5950c7ffb87102bfdfccf796fe8efb64f483484594dfd1bad875f945",
+      "sha256": "e92892b51400a4f4fa2f7f337fd94e7ab18774c597000dc57e1ea6934a313bed",
       "bytes": 883
     }
   ]
