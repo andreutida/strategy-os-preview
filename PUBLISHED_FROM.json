@@ -4,9 +4,9 @@
   "source": {
     "repository": "andreutida/strategy-os-",
     "branch": "main",
-    "commit": "35ac76685f0960e5079d64b527fc0a52e9de4ea8",
-    "commitDate": "2026-11-27T19:39:55-03:00",
-    "subject": "Agrupamento recolhido sem a contagem de conteúdo na tela"
+    "commit": "365ca33fabf3d6776f8942080e083bd716f8efe8",
+    "commitDate": "2026-11-27T22:51:43-03:00",
+    "subject": "Alinhar entre agrupamentos: não grava posição nova em vizinhos só deslocados no desenho; mensagem da recusa mais exata"
   },
   "build": {
     "directory": "react-flow-editor",
@@ -15,19 +15,24 @@
   },
   "files": [
     {
+      "path": "assets/ContextMapApp-3ljpkJY7.js",
+      "sha256": "d2e799c34b78f06ffb69180df5f5f967dfb1bceb35a672bc4787802952954f57",
+      "bytes": 111185
+    },
+    {
       "path": "assets/ContextMapApp-B4qKjDVP.css",
       "sha256": "1629edc899b7edefd0bbd4601dead38a1e0dd1c330efdfa5c1191316a5285897",
       "bytes": 34566
     },
     {
-      "path": "assets/ContextMapApp-ZGdrzhEU.js",
-      "sha256": "31bc70693dbd2a725832d535e76a8250f320775a0326448f77074de2668d34b0",
-      "bytes": 110734
+      "path": "assets/MarketMapApp-B43wyBP0.js",
+      "sha256": "771ea22db74fb52f81b8089696d6fd36f10520c6ea1277f4a38fc840e54be99d",
+      "bytes": 228
     },
     {
-      "path": "assets/MarketMapApp-BkSEjsFo.js",
-      "sha256": "22152eff8e06736fa158efca01a9ff774b5f1faa44444ef93fb7411d82eb4d3e",
-      "bytes": 228
+      "path": "assets/PlanMapApp-BtyL4suE.js",
+      "sha256": "8085cae34f9e374352847cea1713e76562c2835e0e4eab9d069d6375c69488d1",
+      "bytes": 163731
     },
     {
       "path": "assets/PlanMapApp-MFKinriR.css",
@@ -35,29 +40,24 @@
       "bytes": 67958
     },
     {
-      "path": "assets/PlanMapApp-V-Q9vNfX.js",
-      "sha256": "38a19d0a3936ad91259e975f7f9b9db08d4f1e6b6ad6cb02961a22d4143cb4c0",
-      "bytes": 163731
-    },
-    {
-      "path": "assets/cloudAdapter-CLW9iRw9.js",
-      "sha256": "7ed09ed2a47a205f0c08711ecd20a5e24d85f8ea62dfc1c466109e77bc3dcd5f",
+      "path": "assets/cloudAdapter-DvfL7WfO.js",
+      "sha256": "c51fa0ed21594fb105cf6503117c75fe8d756c2812b7bb12a70d22be809ecc93",
       "bytes": 2078
     },
     {
-      "path": "assets/idbBackend-D1zZACVx.js",
-      "sha256": "b6607a3e1753e5c7da07dd60ba98d9320c8531dfc29b14161c32bebb58c69964",
+      "path": "assets/idbBackend-CqrAuEOs.js",
+      "sha256": "7892a7a1a70379cb3e0886ebdcc12ce54b162fd1456d5a40d3e88bdc3b190bd3",
       "bytes": 24127
+    },
+    {
+      "path": "assets/index-BBf2CNIV.js",
+      "sha256": "b2f89f44359313934e2653ca50c3291ac6662ea9c8fb11cc3abb4447cf755264",
+      "bytes": 579502
     },
     {
       "path": "assets/index-CVvJ_6M4.css",
       "sha256": "199f2e22334a98f228daffda108254d7736140e5e43e865a911368c4d4a86773",
       "bytes": 109930
-    },
-    {
-      "path": "assets/index-DASZzDIo.js",
-      "sha256": "b0ed6fb798517326263a178aae1d6a30b0e064ab90beadb788fa25ac77c959e8",
-      "bytes": 579502
     },
     {
       "path": "assets/marketPanel-B2IYkVH8.js",
@@ -70,13 +70,13 @@
       "bytes": 8539
     },
     {
-      "path": "assets/repository-BPM56_2M.js",
-      "sha256": "4352e73b7d7c9defedd802e29ded90ab5a8cfe37c41ff429424c9d00f288710a",
-      "bytes": 84861
+      "path": "assets/repository-apiaGp1N.js",
+      "sha256": "a7afaa824b5b6933fb11ed7ef16a00091d4a876d0526e188c59ee037c9fc3968",
+      "bytes": 87040
     },
     {
       "path": "index.html",
-      "sha256": "e92892b51400a4f4fa2f7f337fd94e7ab18774c597000dc57e1ea6934a313bed",
+      "sha256": "af01a8eeff1ddd69c582c7b194ff3d74a57fdb364cc1b75f959d6fb53f8cff88",
       "bytes": 883
     }
   ]
