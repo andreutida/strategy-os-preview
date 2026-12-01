@@ -4,9 +4,9 @@
   "source": {
     "repository": "andreutida/strategy-os-",
     "branch": "main",
-    "commit": "365ca33fabf3d6776f8942080e083bd716f8efe8",
-    "commitDate": "2026-11-27T22:51:43-03:00",
-    "subject": "Alinhar entre agrupamentos: não grava posição nova em vizinhos só deslocados no desenho; mensagem da recusa mais exata"
+    "commit": "e150ca9c888dd4aad4630570a0bb457e53c75e69",
+    "commitDate": "2026-11-28T18:30:24-03:00",
+    "subject": "Nuvem etapa 2: regra do salvamento pendente da Matriz extraída (SaveGate) e testada como comportamento"
   },
   "build": {
     "directory": "react-flow-editor",
@@ -15,24 +15,24 @@
   },
   "files": [
     {
-      "path": "assets/ContextMapApp-3ljpkJY7.js",
-      "sha256": "d2e799c34b78f06ffb69180df5f5f967dfb1bceb35a672bc4787802952954f57",
-      "bytes": 111185
-    },
-    {
       "path": "assets/ContextMapApp-B4qKjDVP.css",
       "sha256": "1629edc899b7edefd0bbd4601dead38a1e0dd1c330efdfa5c1191316a5285897",
       "bytes": 34566
     },
     {
-      "path": "assets/MarketMapApp-B43wyBP0.js",
-      "sha256": "771ea22db74fb52f81b8089696d6fd36f10520c6ea1277f4a38fc840e54be99d",
+      "path": "assets/ContextMapApp-DyDBoQhC.js",
+      "sha256": "066c52d14c2c969ee013958b0cc4aac1bd66697c440e391e1b0a1a06d79ec4d8",
+      "bytes": 111192
+    },
+    {
+      "path": "assets/MarketMapApp-Cg-XjJku.js",
+      "sha256": "564afffe4944236c84f1b4aa8a88c5053185d9fd7793b11790d0e3822c4b55b0",
       "bytes": 228
     },
     {
-      "path": "assets/PlanMapApp-BtyL4suE.js",
-      "sha256": "8085cae34f9e374352847cea1713e76562c2835e0e4eab9d069d6375c69488d1",
-      "bytes": 163731
+      "path": "assets/PlanMapApp-CX-Vwipr.js",
+      "sha256": "0564b3d4fad343112729cfbe3abb2bc03ecc0a656e99c6092d5fa499d7336c1e",
+      "bytes": 163830
     },
     {
       "path": "assets/PlanMapApp-MFKinriR.css",
@@ -45,24 +45,29 @@
       "bytes": 2078
     },
     {
-      "path": "assets/idbBackend-CqrAuEOs.js",
-      "sha256": "7892a7a1a70379cb3e0886ebdcc12ce54b162fd1456d5a40d3e88bdc3b190bd3",
+      "path": "assets/idbBackend-B5ubo4h7.js",
+      "sha256": "4b25a83e48066331239319b5987db63eb2a3f20a2094384e3ad9599dc8a6e47d",
       "bytes": 24127
     },
     {
-      "path": "assets/index-BBf2CNIV.js",
-      "sha256": "b2f89f44359313934e2653ca50c3291ac6662ea9c8fb11cc3abb4447cf755264",
-      "bytes": 579502
+      "path": "assets/index-BvZdxdLt.js",
+      "sha256": "64ace87d7e61ae33894122a6bee0df01ac527eed713a8bf2310b97df5d7dbac5",
+      "bytes": 584654
     },
     {
-      "path": "assets/index-CVvJ_6M4.css",
-      "sha256": "199f2e22334a98f228daffda108254d7736140e5e43e865a911368c4d4a86773",
-      "bytes": 109930
+      "path": "assets/index-C8ReFBHG.css",
+      "sha256": "b28475f541d06ad04402c18db318ac91e43aea779806ceae1a43d524511e183b",
+      "bytes": 110078
     },
     {
       "path": "assets/marketPanel-B2IYkVH8.js",
       "sha256": "4f412c0536809bbe7a9ece506b7113b466e3c478455a9654382b68f283ef4bab",
       "bytes": 77964
+    },
+    {
+      "path": "assets/matrixCloudAdapter-C5pXp5GG.js",
+      "sha256": "0b82fbb43350448e9ca056963280b55799a26de51daad7dbbb4852ab86c58f8f",
+      "bytes": 3033
     },
     {
       "path": "assets/react-sySUN5R7.js",
@@ -76,7 +81,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "af01a8eeff1ddd69c582c7b194ff3d74a57fdb364cc1b75f959d6fb53f8cff88",
+      "sha256": "434b34a78c89d39e6a4f701e35f9fd462a2cff42e3bd671c6b9e2c6587289fcb",
       "bytes": 883
     }
   ]
