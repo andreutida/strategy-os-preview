@@ -4,9 +4,9 @@
   "source": {
     "repository": "andreutida/strategy-os-",
     "branch": "main",
-    "commit": "4b50998de4bd88ecb21b5ce277ec176664b07dfa",
-    "commitDate": "2026-12-02T13:55:16-03:00",
-    "subject": "Receita: tons por nível mais distintos; seta do botão fora do nome acessível"
+    "commit": "ea7fd62645cfca0da009a2f680632581dbf3abdb",
+    "commitDate": "2026-12-02T14:53:18-03:00",
+    "subject": "Receita: destaque só com mouse de verdade e foco de teclado (não fica preso após clique nem em toque)"
   },
   "build": {
     "directory": "react-flow-editor",
@@ -20,13 +20,13 @@
       "bytes": 34566
     },
     {
-      "path": "assets/ContextMapApp-BJ0IOYxU.js",
-      "sha256": "8208336d85ebe91d7acc3021e9ea645e31aa94e9b31f8586431f81f418001968",
+      "path": "assets/ContextMapApp-BWIYMbt_.js",
+      "sha256": "fb5b432aeb7e49eb6913989026374b36c4621d2e1b4323b8b0c19cdf6cb9c045",
       "bytes": 111192
     },
     {
-      "path": "assets/MarketMapApp-CUeo2VCS.js",
-      "sha256": "eac16f7bbc2242572c1249fa8e4e908f635232daca00f83d737024459e974c81",
+      "path": "assets/MarketMapApp-C8B1lwxJ.js",
+      "sha256": "55a1e8f5ce06b275344ea028d75f7bdaa653556447de3633c4afaa2f047a9dee",
       "bytes": 271
     },
     {
@@ -35,19 +35,19 @@
       "bytes": 67958
     },
     {
-      "path": "assets/PlanMapApp-szlu6DCO.js",
-      "sha256": "c3c33a8edb8cc475f1a5f4f816224b32b429cb1258c418f9b13988e1fa1bc2d5",
+      "path": "assets/PlanMapApp-XQBxIhCQ.js",
+      "sha256": "bf05aab47bf17f25fddd6adb66fc53860c7f8cee94141a6b2b0a816ba60dde2d",
       "bytes": 121425
     },
     {
-      "path": "assets/RevenueApp-D6CTPcZw.css",
-      "sha256": "e214906653d138bb1e5895afe8ea0cf70137c6a3207e7c708794d12889def4c4",
-      "bytes": 3501
+      "path": "assets/RevenueApp-BxFWH_MU.css",
+      "sha256": "649a4327ff9806fa99d73e7d4602cd206d3eebaeb8765e596c06428871af36ce",
+      "bytes": 3261
     },
     {
-      "path": "assets/RevenueApp-DqIJtEv8.js",
-      "sha256": "2d8e9fb1dc37975b388fb7e2b59fae9f2fcca99791bacc7b57d8661737f3cf0a",
-      "bytes": 22589
+      "path": "assets/RevenueApp-D5DumAl_.js",
+      "sha256": "dd424d9f67554c6ed4463a1919aa74d379e57998d742d5bcb235f0412381cb67",
+      "bytes": 22569
     },
     {
       "path": "assets/cloudAdapter-DvfL7WfO.js",
@@ -65,8 +65,8 @@
       "bytes": 5391
     },
     {
-      "path": "assets/idbBackend-BEXehixO.js",
-      "sha256": "aa73539153f1ac3806bd337a96bcecdfb4bc8653d33b052ced112c5cd34c7b9c",
+      "path": "assets/idbBackend-B9psW5UF.js",
+      "sha256": "5e7a261e388defbf5eca7f6d8722409afe2f560b0ebd5bbcd9466af3a84723fe",
       "bytes": 12252
     },
     {
@@ -75,8 +75,8 @@
       "bytes": 110078
     },
     {
-      "path": "assets/index-oZ4v5dcx.js",
-      "sha256": "33090bceb225ae710057ab726ce9eb1d1a93b3a68ff7b29911d421b888507cae",
+      "path": "assets/index-CqBmuG2w.js",
+      "sha256": "33ac6e9ec0f6a939a6422df23a430181543ac564c6282a27c74b24d92f632dab",
       "bytes": 585819
     },
     {
@@ -85,8 +85,8 @@
       "bytes": 77964
     },
     {
-      "path": "assets/matrixCloudAdapter-CEKwh_Tc.js",
-      "sha256": "36b4078be6b2819f5e86faefa754f949b7a625fb39e348b9f6b10e38450acbf0",
+      "path": "assets/matrixCloudAdapter-DZJTV4ZF.js",
+      "sha256": "99d41579005b7c84ade5023e978cbcc5c53de907855c4aa337c645f6294d3ffe",
       "bytes": 3033
     },
     {
@@ -116,7 +116,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "65a473e5f3d7ea8ddd9df15459701411e92e73ce19bbf2466f5ce94209108864",
+      "sha256": "b261c4c372d7d4aa2e1fc3268222b22755a0aac064a538f70952cbaf76cd576d",
       "bytes": 883
     }
   ]
