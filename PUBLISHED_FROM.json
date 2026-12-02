@@ -4,9 +4,9 @@
   "source": {
     "repository": "andreutida/strategy-os-",
     "branch": "main",
-    "commit": "e150ca9c888dd4aad4630570a0bb457e53c75e69",
-    "commitDate": "2026-11-28T18:30:24-03:00",
-    "subject": "Nuvem etapa 2: regra do salvamento pendente da Matriz extraída (SaveGate) e testada como comportamento"
+    "commit": "966ba6f5eaae3fb08ce7706b2e6b3a2411af29ea",
+    "commitDate": "2026-12-01T21:23:10-03:00",
+    "subject": "Nuvem etapa 3: Mapa de Planos e Mapa de Mercado sincronizam entre aparelhos"
   },
   "build": {
     "directory": "react-flow-editor",
@@ -20,19 +20,19 @@
       "bytes": 34566
     },
     {
-      "path": "assets/ContextMapApp-DyDBoQhC.js",
-      "sha256": "066c52d14c2c969ee013958b0cc4aac1bd66697c440e391e1b0a1a06d79ec4d8",
+      "path": "assets/ContextMapApp-BsfKLrtC.js",
+      "sha256": "9313d518d60c3bc92535a5096e39a1e5f968fd91f620c3f53af0bf6178bd36f5",
       "bytes": 111192
     },
     {
-      "path": "assets/MarketMapApp-Cg-XjJku.js",
-      "sha256": "564afffe4944236c84f1b4aa8a88c5053185d9fd7793b11790d0e3822c4b55b0",
-      "bytes": 228
+      "path": "assets/MarketMapApp-CibREiLe.js",
+      "sha256": "bafdb3866ddccd9c9b35cf3c5428c6fef27f0d69b7697d2ec65cb4c831243656",
+      "bytes": 271
     },
     {
-      "path": "assets/PlanMapApp-CX-Vwipr.js",
-      "sha256": "0564b3d4fad343112729cfbe3abb2bc03ecc0a656e99c6092d5fa499d7336c1e",
-      "bytes": 163830
+      "path": "assets/PlanMapApp-BSgN2_ko.js",
+      "sha256": "b3e3af151954eff6ca3bf9a4b794677711ba7dac5b850f3e5d7b0216da3586e3",
+      "bytes": 121425
     },
     {
       "path": "assets/PlanMapApp-MFKinriR.css",
@@ -45,14 +45,19 @@
       "bytes": 2078
     },
     {
-      "path": "assets/idbBackend-B5ubo4h7.js",
-      "sha256": "4b25a83e48066331239319b5987db63eb2a3f20a2094384e3ad9599dc8a6e47d",
-      "bytes": 24127
+      "path": "assets/cloudAdapter-qlnWva0B.js",
+      "sha256": "73491b2038022ca3873c381fc19eadb272713cd24c8f4973ea8c2707c0052ac6",
+      "bytes": 2429
     },
     {
-      "path": "assets/index-BvZdxdLt.js",
-      "sha256": "64ace87d7e61ae33894122a6bee0df01ac527eed713a8bf2310b97df5d7dbac5",
-      "bytes": 584654
+      "path": "assets/cloudEvents-DxT73-S2.js",
+      "sha256": "9dfac42bf6d1df8887e1643e57e3cbe7584b73545db2ce7fe74a947e38081c14",
+      "bytes": 5391
+    },
+    {
+      "path": "assets/idbBackend-C6jAkFU4.js",
+      "sha256": "aab84184b37760006c98d47ed84a80b4d6b2a23703b73d83103fa8e0be103fb0",
+      "bytes": 12252
     },
     {
       "path": "assets/index-C8ReFBHG.css",
@@ -60,14 +65,24 @@
       "bytes": 110078
     },
     {
+      "path": "assets/index-DctEwZ3z.js",
+      "sha256": "aad42e4cdb988fdc9bb2baefef104118c206f32ebf9044ccc9bc01e92ec9219e",
+      "bytes": 585220
+    },
+    {
       "path": "assets/marketPanel-B2IYkVH8.js",
       "sha256": "4f412c0536809bbe7a9ece506b7113b466e3c478455a9654382b68f283ef4bab",
       "bytes": 77964
     },
     {
-      "path": "assets/matrixCloudAdapter-C5pXp5GG.js",
-      "sha256": "0b82fbb43350448e9ca056963280b55799a26de51daad7dbbb4852ab86c58f8f",
+      "path": "assets/matrixCloudAdapter-DQrlYY1r.js",
+      "sha256": "a8e31914731d224581b121ac862788bb4e23527b9a912d6cea722ebf09cabb1b",
       "bytes": 3033
+    },
+    {
+      "path": "assets/profile-2iXLknZE.js",
+      "sha256": "874c4b97264fed7acbbf8024fbd8202e2e40a4eaf56c2bcab3719f9b45e29eb0",
+      "bytes": 27522
     },
     {
       "path": "assets/react-sySUN5R7.js",
@@ -75,13 +90,23 @@
       "bytes": 8539
     },
     {
+      "path": "assets/repository-BjXDOw0g.js",
+      "sha256": "f3bbf5d0581de3c4091401ae8c19f99c7a8a7c72a14191893ce558a2688bf3c5",
+      "bytes": 12169
+    },
+    {
       "path": "assets/repository-apiaGp1N.js",
       "sha256": "a7afaa824b5b6933fb11ed7ef16a00091d4a876d0526e188c59ee037c9fc3968",
       "bytes": 87040
     },
     {
+      "path": "assets/validate-m_-cTsd-.js",
+      "sha256": "a238e0893b471445b63065e21f5166f07c866370b2b726b5ea9844cad194e7bd",
+      "bytes": 11305
+    },
+    {
       "path": "index.html",
-      "sha256": "434b34a78c89d39e6a4f701e35f9fd462a2cff42e3bd671c6b9e2c6587289fcb",
+      "sha256": "2a28c51a19793b57df7b9fadc05811854cc5966ba5b636cd3601da7497b7210c",
       "bytes": 883
     }
   ]
