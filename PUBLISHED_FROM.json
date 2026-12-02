@@ -4,9 +4,9 @@
   "source": {
     "repository": "andreutida/strategy-os-",
     "branch": "main",
-    "commit": "966ba6f5eaae3fb08ce7706b2e6b3a2411af29ea",
-    "commitDate": "2026-12-01T21:23:10-03:00",
-    "subject": "Nuvem etapa 3: Mapa de Planos e Mapa de Mercado sincronizam entre aparelhos"
+    "commit": "db32a637b77627e18ab202808f8d5aab011f041c",
+    "commitDate": "2026-12-02T12:50:28-03:00",
+    "subject": "Receita: fórmula de ROL sem resultado salvo é recusada em vez de virar célula vazia (P2 do Codex)"
   },
   "build": {
     "directory": "react-flow-editor",
@@ -20,24 +20,34 @@
       "bytes": 34566
     },
     {
-      "path": "assets/ContextMapApp-BsfKLrtC.js",
-      "sha256": "9313d518d60c3bc92535a5096e39a1e5f968fd91f620c3f53af0bf6178bd36f5",
+      "path": "assets/ContextMapApp-CMy4CtVU.js",
+      "sha256": "1fd59bf183e3d431cee02619a547397c45230a11e6c6bb940157811fe195ca1d",
       "bytes": 111192
     },
     {
-      "path": "assets/MarketMapApp-CibREiLe.js",
-      "sha256": "bafdb3866ddccd9c9b35cf3c5428c6fef27f0d69b7697d2ec65cb4c831243656",
+      "path": "assets/MarketMapApp-v3rwCM47.js",
+      "sha256": "6f06b87d4ee05ca2c54945c96777966909c48e83a0ba2927ef65c7953ba26685",
       "bytes": 271
-    },
-    {
-      "path": "assets/PlanMapApp-BSgN2_ko.js",
-      "sha256": "b3e3af151954eff6ca3bf9a4b794677711ba7dac5b850f3e5d7b0216da3586e3",
-      "bytes": 121425
     },
     {
       "path": "assets/PlanMapApp-MFKinriR.css",
       "sha256": "0b4d211c108105eb8a2cf4bc122def316dfddd10fac7bed888d35fb417cf82f8",
       "bytes": 67958
+    },
+    {
+      "path": "assets/PlanMapApp-mkY0k0NG.js",
+      "sha256": "fa01167e0c29c2b7ba6ffa453a5c1f66fb1ccff9040fd67456b60b5eece971a1",
+      "bytes": 121425
+    },
+    {
+      "path": "assets/RevenueApp-DBBtxTmj.css",
+      "sha256": "f1c1f61a59480ae7b877be7d2e00125e9a80e0abeb1f2fed9b711ec9314f9346",
+      "bytes": 2891
+    },
+    {
+      "path": "assets/RevenueApp-orUYUSv4.js",
+      "sha256": "e45f1f4cf79182c0534bf86c546d16900fae9399372c78955d8e134a3d413944",
+      "bytes": 22004
     },
     {
       "path": "assets/cloudAdapter-DvfL7WfO.js",
@@ -55,8 +65,8 @@
       "bytes": 5391
     },
     {
-      "path": "assets/idbBackend-C6jAkFU4.js",
-      "sha256": "aab84184b37760006c98d47ed84a80b4d6b2a23703b73d83103fa8e0be103fb0",
+      "path": "assets/idbBackend-BX0bqOMd.js",
+      "sha256": "12ea95697472b4918f1d2ead2f6f4235ddcc8931b7df68ba9fac79472e3cb253",
       "bytes": 12252
     },
     {
@@ -65,9 +75,9 @@
       "bytes": 110078
     },
     {
-      "path": "assets/index-DctEwZ3z.js",
-      "sha256": "aad42e4cdb988fdc9bb2baefef104118c206f32ebf9044ccc9bc01e92ec9219e",
-      "bytes": 585220
+      "path": "assets/index-CJNQVFfe.js",
+      "sha256": "c581f6e0369a704113f40b7d8eecb4aa1b6e4ba084518afa7e84562ae51186c1",
+      "bytes": 585819
     },
     {
       "path": "assets/marketPanel-B2IYkVH8.js",
@@ -75,8 +85,8 @@
       "bytes": 77964
     },
     {
-      "path": "assets/matrixCloudAdapter-DQrlYY1r.js",
-      "sha256": "a8e31914731d224581b121ac862788bb4e23527b9a912d6cea722ebf09cabb1b",
+      "path": "assets/matrixCloudAdapter-BO4i4JV4.js",
+      "sha256": "25291a79765db16b25fc10b7da8e9d3fc2959753313b024f296f0a89391cf6c8",
       "bytes": 3033
     },
     {
@@ -106,7 +116,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "2a28c51a19793b57df7b9fadc05811854cc5966ba5b636cd3601da7497b7210c",
+      "sha256": "ecc8b24eabf2b15c559dad532fff7bcf785908b6750734275097ecbc005a6fae",
       "bytes": 883
     }
   ]
