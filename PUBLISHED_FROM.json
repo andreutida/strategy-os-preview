@@ -4,9 +4,9 @@
   "source": {
     "repository": "andreutida/strategy-os-",
     "branch": "main",
-    "commit": "766d5fe805d0603abaf3134581f16647566f0638",
-    "commitDate": "2026-12-05T00:25:21-03:00",
-    "subject": "Merge pull request #118 from andreutida/mapa/competidores"
+    "commit": "6ea8da69ea30693aec831640f9b830f4be4cdf31",
+    "commitDate": "2026-12-05T20:36:03-03:00",
+    "subject": "Merge pull request #119 from andreutida/reverter/mapa-competidores"
   },
   "build": {
     "directory": "react-flow-editor",
@@ -15,14 +15,9 @@
   },
   "files": [
     {
-      "path": "assets/CompetitorsApp-CCh9-aTI.css",
-      "sha256": "d80c48dbd39268e5e301d85dd73b2f323d88fb6cc31f0ff8aef16d9bb5e6fa11",
-      "bytes": 7220
-    },
-    {
-      "path": "assets/CompetitorsApp-CoZ85iyR.js",
-      "sha256": "3218d6a1c33fadf880b04c51c6a113bb2c6f8bc8f539328048071d9817fdc305",
-      "bytes": 160505
+      "path": "assets/ContextMapApp-5DRqwNvK.js",
+      "sha256": "30eae91e69f5fce27dcb06130879e183585647b0cd372051b2cb2fee26ab2019",
+      "bytes": 111164
     },
     {
       "path": "assets/ContextMapApp-B4qKjDVP.css",
@@ -30,18 +25,13 @@
       "bytes": 34566
     },
     {
-      "path": "assets/ContextMapApp-Dii_Yxy_.js",
-      "sha256": "e6d3f0b701fb480ecb203b25fc54150f6fc1d2a38d5088025c42ec788ccf86c1",
-      "bytes": 111164
-    },
-    {
-      "path": "assets/MarketMapApp-HwwcwyoD.js",
-      "sha256": "40079d574e2d51e978e41ff13e835a252ff0fd50f506fcf06dcc7cc7bacdc2ac",
+      "path": "assets/MarketMapApp-Ol21kDcn.js",
+      "sha256": "6cd64f8f7aea89baf980bb9f9c8188d209548a7bb398d8a103da704cc35fa94c",
       "bytes": 271
     },
     {
-      "path": "assets/PlanMapApp-6CZonRzU.js",
-      "sha256": "26c162a12f9d658b1bd3ca3b3b271bbd6a5e9559948849b3faa3e0ec168297a8",
+      "path": "assets/PlanMapApp-DM6-gNeI.js",
+      "sha256": "640176de0127566df7173ab5c6eead0e9919a4c04b912bf158b74047ea565c3f",
       "bytes": 121417
     },
     {
@@ -50,14 +40,14 @@
       "bytes": 67958
     },
     {
+      "path": "assets/RevenueApp-BrcPh9qZ.js",
+      "sha256": "1471dc787ae49a7e16aa9d773045dc020e58b250e6aac9a694e3daae5c1765c5",
+      "bytes": 23847
+    },
+    {
       "path": "assets/RevenueApp-cLWwhM2t.css",
       "sha256": "047178a4924da213f094332984ece07030cedfacd345bb74eb3ef8a059c15ed1",
       "bytes": 4664
-    },
-    {
-      "path": "assets/RevenueApp-jjbHf-NA.js",
-      "sha256": "aacb9d498ecc922ffaedb3ee40f375fe690019406a12deed89037e58fa9baf87",
-      "bytes": 23847
     },
     {
       "path": "assets/cloudAdapter-DvfL7WfO.js",
@@ -75,9 +65,14 @@
       "bytes": 5391
     },
     {
-      "path": "assets/idbBackend-DqSAhtsK.js",
-      "sha256": "54ec89f489cff85679c7afd575e0ec88d2e265a61a469f26cb7860284171f2c9",
+      "path": "assets/idbBackend-B2iteTv0.js",
+      "sha256": "073f9001287838c21d9b6c13caeb7c943f6cdee4b42ecd91d288e9ff64f08011",
       "bytes": 12252
+    },
+    {
+      "path": "assets/index-8z_B_WGL.js",
+      "sha256": "b2192324f03fe1c303233bed7c8974ee9421e778541fbb08a5ba4f6ea8c24bcc",
+      "bytes": 594820
     },
     {
       "path": "assets/index-C8ReFBHG.css",
@@ -85,23 +80,18 @@
       "bytes": 110078
     },
     {
-      "path": "assets/index-CkkWr254.js",
-      "sha256": "f7e0eb9dec4f81fd36ae398bcab80ff086027739d78242e5d1deaaac7c6607a1",
-      "bytes": 595487
-    },
-    {
       "path": "assets/marketPanel-B2IYkVH8.js",
       "sha256": "4f412c0536809bbe7a9ece506b7113b466e3c478455a9654382b68f283ef4bab",
       "bytes": 77964
     },
     {
-      "path": "assets/matrixCloudAdapter-CGgKNrSK.js",
-      "sha256": "c3e7c28560cf274415710ac84f6ee0d582a1b76dc5327f85f5ec5badadd2b739",
+      "path": "assets/matrixCloudAdapter-hQtw3WOK.js",
+      "sha256": "8f0e79a0e80f9329947ad21194eff6043fa0b28311dbfe8f5fb5e69b26d2d3d2",
       "bytes": 3033
     },
     {
-      "path": "assets/profile-ZHcryIl9.js",
-      "sha256": "a8b1cb352d72b8a29cd834c5f710fb56d2046cc72632a22ca12b741f0966e48c",
+      "path": "assets/profile-DPzMwjlx.js",
+      "sha256": "2ca192015d2ddf1c5b7eaeb209303214530891248f9cc021a93ed74ad4d67c19",
       "bytes": 27527
     },
     {
@@ -115,18 +105,13 @@
       "bytes": 87040
     },
     {
-      "path": "assets/sat-BGy4tBT4.jpg",
-      "sha256": "6cad5cc29ef5f4a75baf742925d92e81dd4334d64e7c8ec8cf996bc6e40ee2ae",
-      "bytes": 180424
-    },
-    {
       "path": "assets/validate-m_-cTsd-.js",
       "sha256": "a238e0893b471445b63065e21f5166f07c866370b2b726b5ea9844cad194e7bd",
       "bytes": 11305
     },
     {
       "path": "index.html",
-      "sha256": "c7e68d83a9555bebcca50018ba80efdfe7c631cd0d93dc34b32f852d2cac89ab",
+      "sha256": "729a340a34f8d3ce3def4a236c4b0fe18a547e968c3bf2f9cbd047bea196c579",
       "bytes": 806
     }
   ]

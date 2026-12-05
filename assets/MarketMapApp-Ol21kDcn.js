@@ -1,0 +1,1 @@
+import{B as e}from"./index-8z_B_WGL.js";import{t}from"./PlanMapApp-DM6-gNeI.js";import{MARKET_PROFILE as n}from"./profile-DPzMwjlx.js";var r=e();function i({moduleSwitcher:e,leaveGuard:i}){return(0,r.jsx)(t,{moduleSwitcher:e,profile:n,leaveGuard:i})}export{i as default};
