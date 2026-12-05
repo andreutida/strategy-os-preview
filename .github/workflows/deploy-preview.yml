@@ -28,7 +28,7 @@ jobs:
           import { cpSync, mkdirSync, readFileSync, readdirSync, statSync } from "node:fs";
           import { dirname, join } from "node:path";
           const provenance = JSON.parse(readFileSync("PUBLISHED_FROM.json", "utf8"));
-          const allowed = [/^index\.html$/, /^assets\/[A-Za-z0-9_.-]+\.(js|css)$/];
+          const allowed = [/^index\.html$/, /^assets\/[A-Za-z0-9_.-]+\.(js|css|jpg)$/];
           const walk = (dir, base = "") => readdirSync(dir).flatMap((name) => {
             const relative = base ? `${base}/${name}` : name;
             return statSync(join(dir, name)).isDirectory() ? walk(join(dir, name), relative) : [relative];
